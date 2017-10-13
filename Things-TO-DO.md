@@ -1,4 +1,4 @@
-### This is a basic list of things I eventually want done with this program before I'll say it's in a decent state
+### List of things to do before I'll say it's in a decent state
 
 **Large-scale Refactor:** The current implementation of everything works pretty well, and has yet to critically fail. However, the main code loop needs to be split into a few more sane classes. It was great for a quick project, but now it's time to transform into a *real* project. After that's done, I need to reevaluate how Handlers are loaded - and how they return errors/success/etc. Additionally, the extra classes can probably be enhanced.
 
