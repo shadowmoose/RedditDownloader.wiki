@@ -1,4 +1,4 @@
-# List of things to do before I'll say it's in a decent state
+# List of things to do before I'll call it "Decent"
 
 ## High Priority:
 
