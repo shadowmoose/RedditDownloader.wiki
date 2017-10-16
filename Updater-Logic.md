@@ -1,4 +1,3 @@
-# Updater Process:
 _A few people may find the updater process used here interesting. It's pretty simple, so here's a run-through:_
 
 * Download all existing files (as it already does) from the github manifest
