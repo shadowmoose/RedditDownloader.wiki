@@ -10,6 +10,6 @@
 
 ## Low Priority:
 
-**Deduplicate Downloaded Files:** The program should generate a hash for every file it downloads, and compare that hash against anything else it pulls in. It can't preemptively catch duplicates, but it could be used in conjunction with the Manifest to prevent them in the future, and it'll save potentially a lot of disk space for some users.
+**Deduplicate Downloaded Files:** The program should generate a hash for every file it downloads, and compare that hash against anything else it pulls in. It can't preemptively catch duplicates, but it could be used in conjunction with the Manifest to prevent them in the future, and it'll save potentially a lot of disk space for some users. [Maybe something a bit more fun?](https://blog.iconfinder.com/detecting-duplicate-images-using-python-cb240b05a3b6)
 
 **Respect the manifest:** The program needs to actually consult with the Manifest, unless specifically told not to. Opt-out is the expected behavior, where it'll skip every single RedditElement it's historically completed. Opt-out also allows for continuous updating of galleries and non-static content if the user so desires.
