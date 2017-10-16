@@ -1,4 +1,6 @@
-# Process:
+# Updater Process:
+_A few people may find the updater process used here interesting. It's pretty simple, so here's a run-through:_
+
 * Download all existing files (as it already does) from the github manifest
   * This could possibly be skipped, in favor of assuming the initial download will be complete.
 * Query the difference between release version and current_version, and run through the logic below for each file in 'files'
@@ -7,9 +9,11 @@
 
 Each file object has a 'status' field, to determine what overall has changed since the supplied earlier version.
 
-Download URLs for each file are located in 'raw_url' of each file object.
+The direct download URLs for each file are located in 'raw_url' of each file object.
 
-* renamed:  change existing file 'previous_filename' into 'filename'
-* modified: redownload
-* added:    download
-* removed:  delete 'filename'
+### File Status:
+
+* **renamed:**  change existing file 'previous_filename' into 'filename'
+* **modified:** redownload
+* **added:**    download
+* **removed:**  delete 'filename'
