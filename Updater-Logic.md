@@ -1,7 +1,5 @@
 _A few people may find the updater process used here interesting. It's pretty simple, so here's a run-through:_
 
-* Download all existing files (as it already does) from the github manifest
-  * This could possibly be skipped, in favor of assuming the initial download will be complete.
 * Query the difference between release version and current_version, and run through the logic below for each file in 'files'
 	
 [Demo Query Link](https://api.github.com/repos/shadowmoose/RedditDownloader/compare/700994aecf9066bea2656873e90001b7356f1a14...1d6dea2f3a7d1165f09346020cf8cb268ccda801)
