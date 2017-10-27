@@ -2,10 +2,6 @@
 
 ## High Priority:
 
-**Large-scale Refactor:** The refactor is underway, and mostly completed. Stay tuned.
-
-**Make Updater More "All-in-One":** The updater now keeps things mostly up-to-date, but it can still be made much better.
-
 **Settings Changes:** I need to build a more clever way to handle settings. They don't need to be rebuilt from the ground up, but they do need to be adjusted. The current hand-off method between the Settings and the Command Line is ugly, and the "Settings.get()" being able to trigger a save for non-default values may be downright *terrible*. I should figure out if I'm okay with adding new settings on-the-fly, or if it would be far better to standardize the settings template (and perhaps clean up the settings actually required a bit).
 
 ## Low Priority:
