@@ -1,3 +1,10 @@
+# List of things to do pre-2.0
+
++ Full Wizard Test
++ Expand tests to include more files/all Handlers
++ (Probably) include a fix for broken Win10 Directories.
++ Chase down remaining TODOs
+
 # List of things to do before I'll call it "Decent"
 
 ## Low Priority:
@@ -5,4 +12,3 @@
 
 **Enhanced File Deduplication:** Now that hash and visual deduplication work, consider checking metadata for larger files to try and cut down on copies of larger video files.
 
-**Path Length Fix:** I have a fix in the works which should generally work, but it may be better to instead incrementally size down the maximum length of all inserted variables until the path fits within bounds. This might come out looking cleaner, and I think it's safe to assume things like subreddits won't be large enough to require reducing.
