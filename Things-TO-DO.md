@@ -12,3 +12,4 @@
 
 **Enhanced File Deduplication:** Now that hash and visual deduplication work, consider checking metadata for larger files to try and cut down on copies of larger video files.
 
+**Direct URL Download:** It'd be kinda cool to let the user directly pass in a raw URL, which would then be pushed through the Handlers. Maybe look at expanding threading support for albums to accompany this change.
