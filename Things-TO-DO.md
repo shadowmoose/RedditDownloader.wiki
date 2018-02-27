@@ -1,6 +1,6 @@
 # List of things to do pre-2.0
 
-+ Full Wizard Test
++ Full Wizard & Source/Filter Test
 + Expand tests to include more files/all Handlers
 + ~~(Probably) include a fix for broken Win10 Directories.~~
 + Chase down remaining TODOs
