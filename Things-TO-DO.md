@@ -2,7 +2,7 @@
 
 + Full Wizard Test
 + Expand tests to include more files/all Handlers
-+ (Probably) include a fix for broken Win10 Directories.
++ ~~(Probably) include a fix for broken Win10 Directories.~~
 + Chase down remaining TODOs
 
 # List of things to do before I'll call it "Decent"
