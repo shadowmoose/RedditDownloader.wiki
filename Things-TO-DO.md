@@ -5,7 +5,7 @@
 + ~~(Probably) include a fix for broken Win10 Directories.~~
 + Chase down remaining TODOs
 + ~~Source for the user's Home Page Feed~~
-
++ Since it's all threaded now, loading posts could be queued in realtime to accelerate startup.
 
 # List of things to do before I'll call it "Decent"
 
