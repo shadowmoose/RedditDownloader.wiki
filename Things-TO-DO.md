@@ -1,5 +1,4 @@
-# List of things to do pre-2.0
-
+# List of things to do before I'll call it "Done"
 + Full Wizard & Source/Filter Test
 + Expand tests to include more files/all Handlers
 + ~~(Probably) include a fix for broken Win10 Directories.~~
@@ -7,7 +6,7 @@
 + ~~Source for the user's Home Page Feed~~
 + Since it's all threaded now, loading posts could be queued in realtime to accelerate startup.
 
-# List of things to do before I'll call it "Decent"
+
 
 ## Low Priority:
 **Logging System:** RMD needs a way to (optionally) push event information to a global log file. This should be easy to do with a simple static class and lock.
