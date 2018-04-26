@@ -6,6 +6,7 @@
 + ~~Source for the user's Home Page Feed~~
 + Since it's all threaded now, loading posts could be queued in realtime to accelerate startup.
 + The Manifest should store filemtime and hashjar's Hash, rather than re-hashing old files.
++ Text-scraping implementation, of some variety.
 
 
 
