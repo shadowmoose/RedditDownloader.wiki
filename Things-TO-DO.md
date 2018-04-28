@@ -4,10 +4,10 @@
 + ~~(Probably) include a fix for broken Win10 Directories.~~
 + Chase down remaining TODOs
 + ~~Source for the user's Home Page Feed~~
-+ Since it's all threaded now, loading posts could be queued in realtime to accelerate startup.
-+ The Manifest should store filemtime and hashjar's Hash, rather than re-hashing old files.
++ ~~Since it's all threaded now, loading posts could be queued in realtime to accelerate startup.~~
++ ~~The Manifest should store filemtime and hashjar's Hash, rather than re-hashing old files.~~
 + Text-scraping implementation, of some variety.
-+ It may be time, in the interest of large batches, to move manifest information into a SQLite DB.
++ ~~It may be time, in the interest of large batches, to move manifest information into a SQLite DB.~~
 
 
 
