@@ -1,14 +1,16 @@
 # List of things to do before I'll call it "Done"
 + Full Wizard & Source/Filter Test
 + Expand tests to include more files/all Handlers
-+ ~~(Probably) include a fix for broken Win10 Directories.~~
++ Text-scraping implementation, of some variety.
 + Chase down remaining TODOs
++ GUI would be nice.
+
+## Done:
 + ~~Source for the user's Home Page Feed~~
 + ~~Since it's all threaded now, loading posts could be queued in realtime to accelerate startup.~~
 + ~~The Manifest should store filemtime and hashjar's Hash, rather than re-hashing old files.~~
-+ Text-scraping implementation, of some variety.
 + ~~It may be time, in the interest of large batches, to move manifest information into a SQLite DB.~~
-
++ ~~(Probably) include a fix for broken Win10 Directories.~~
 
 
 ## Low Priority:
