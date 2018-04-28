@@ -4,6 +4,7 @@
 + Text-scraping implementation, of some variety.
 + Chase down remaining TODOs
 + GUI would be nice.
++ Probably worth the time to roll up a "db cleanup" method to call on exit.
 
 ## Done:
 + ~~Source for the user's Home Page Feed~~
