@@ -1,5 +1,5 @@
 # List of things to do before I'll call it "Done"
-+ Better 2FA Support, it rebuilt login system
++ Better 2FA Support, or rebuilt login system
 + Full Wizard & Source/Filter Test
 + Expand tests to include more files/all Handlers
 + Text-scraping implementation, of some variety.
