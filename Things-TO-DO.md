@@ -7,6 +7,7 @@
 + GUI would be nice.
 + Probably worth the time to roll up a "db cleanup" method to call on exit.
 + The Manifest test should actually verify the SQL integrity.
++ Look at releasing with a Python Freezer, such as PyInstaller.
 
 ## Done:
 + ~~Source for the user's Home Page Feed~~
