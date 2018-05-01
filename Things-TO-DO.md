@@ -6,7 +6,6 @@
 + Chase down remaining TODOs
 + GUI would be nice.
 + Probably worth the time to roll up a "db cleanup" method to call on exit.
-+ The Manifest test should actually verify the SQL integrity.
 + Look at releasing with a Python Freezer, such as PyInstaller.
 
 ## Done:
@@ -15,6 +14,7 @@
 + ~~The Manifest should store filemtime and hashjar's Hash, rather than re-hashing old files.~~
 + ~~It may be time, in the interest of large batches, to move manifest information into a SQLite DB.~~
 + ~~(Probably) include a fix for broken Win10 Directories.~~
++ ~~The Manifest test should actually verify the SQL integrity.~~
 
 
 ## Low Priority:
