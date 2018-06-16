@@ -1,10 +1,10 @@
 # List of things to do before I'll call it "Done"
 + Better 2FA Support, or rebuilt login system
-+ Full Wizard & Source/Filter Test
++ ~~Full Wizard & Source/Filter Test~~
 + Expand tests to include more files/all Handlers
-+ Text-scraping implementation, of some variety.
++ ~~Text-scraping implementation, of some variety.~~
 + Chase down remaining TODOs
-+ GUI would be nice.
++ GUI would be nice. *-In Progress*
 + Probably worth the time to roll up a "db cleanup" method to call on exit.
 + Look at releasing with a Python Freezer, such as PyInstaller.
 
@@ -20,7 +20,7 @@
 ## Low Priority:
 **Logging System:** RMD needs a way to (optionally) push event information to a global log file. This should be easy to do with a simple static class and lock.
 
-**Settings Changes:** I likely need to build a more clever way to handle settings. They don't need to be rebuilt from the ground up, but they probably do need to be adjusted. The current hand-off method between the Settings and the Command Line is ugly. I should figure out if I'm okay with adding new settings on-the-fly, or if it would be far better to standardize the settings template (and perhaps clean up the settings actually required a bit).
+~~**Settings Changes:** I likely need to build a more clever way to handle settings. They don't need to be rebuilt from the ground up, but they probably do need to be adjusted. The current hand-off method between the Settings and the Command Line is ugly. I should figure out if I'm okay with adding new settings on-the-fly, or if it would be far better to standardize the settings template (and perhaps clean up the settings actually required a bit).~~
 
 **Enhanced File Deduplication:** Now that hash and visual deduplication work, consider checking metadata for larger files to try and cut down on copies of larger video files.
 
