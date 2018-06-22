@@ -12,6 +12,8 @@
 + New Icon
 + Build Wiki documentation.
 + Adjust all guide links in UI to new Wiki pages
++ 2FA login has to be implemented, in at least some capacity.
+  + maybe just make all new users register via oAuth, and prompt old users in the UI.
 
 ## Done:
 + ~~Source for the user's Home Page Feed~~
