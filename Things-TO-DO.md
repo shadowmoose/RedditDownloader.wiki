@@ -8,6 +8,11 @@
 + Probably worth the time to roll up a "db cleanup" method to call on exit.
 + Look at releasing with a Python Freezer, such as PyInstaller.
 
+## Pre-3.0
++ New Icon
++ Build Wiki documentation.
++ Adjust all guide links in UI to new Wiki pages
+
 ## Done:
 + ~~Source for the user's Home Page Feed~~
 + ~~Since it's all threaded now, loading posts could be queued in realtime to accelerate startup.~~
