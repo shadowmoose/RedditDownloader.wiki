@@ -15,6 +15,9 @@
 + 2FA login has to be implemented, in at least some capacity.
   + maybe just make all new users register via oAuth, and prompt old users in the UI.
   + Automatic oAuth page registration is stalled indefinitely until PRAW fixes their stuff.
++ Running the actual download process needs to work.
++ Settings need to detect if a reboot is needed, and restart from bootstrap.
++ Verify all threads cleanly exit & cleanup after download.
 
 ## Done:
 + ~~Source for the user's Home Page Feed~~
