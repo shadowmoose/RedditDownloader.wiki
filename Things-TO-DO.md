@@ -1,12 +1,11 @@
 # List of things to do before I'll call it "Done"
-+ Better 2FA Support, or rebuilt login system
 + ~~Full Wizard & Source/Filter Test~~
 + Expand tests to include more files/all Handlers
 + ~~Text-scraping implementation, of some variety.~~
 + Chase down remaining TODOs
 + GUI would be nice. *-In Progress*
 + Probably worth the time to roll up a "db cleanup" method to call on exit.
-+ Look at releasing with a Python Freezer, such as PyInstaller.
++ Auto-building Docker container for RMD.
 
 ## Pre-3.0
 + New Icon
