@@ -8,7 +8,7 @@
 + Auto-building Docker container for RMD.
 
 ## Pre-3.0
-+ New Icon
++ ~~New Icon~~
 + Build Wiki documentation.
 + Adjust all guide links in UI to new Wiki pages
 + 2FA login has to be implemented, in at least some capacity.
@@ -16,7 +16,7 @@
   + Automatic oAuth page registration is stalled indefinitely until PRAW fixes their stuff.
 + ~~Running the actual download process needs to work.~~
 + ~~Settings need to detect if a reboot is needed, and restart from bootstrap.~~
-+ Verify all threads cleanly exit & cleanup after download.
++ ~~Verify all threads cleanly exit & cleanup after download.~~
 
 ## Done:
 + ~~Source for the user's Home Page Feed~~
