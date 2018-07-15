@@ -35,3 +35,5 @@
 **Enhanced File Deduplication:** Now that hash and visual deduplication work, consider checking metadata for larger files to try and cut down on copies of larger video files.
 
 **Direct URL Download:** It'd be kinda cool to let the user directly pass in a raw URL, which would then be pushed through the Handlers. Maybe look at expanding threading support for albums to accompany this change.
+
+**Multi-File Concurrent Downloading:** If Posts link to pages with multiple files, these files should (ideally) be split up and added to a thread pool. This would allow larger Imgur albums/Tumblr posts/etc to download faster, in the event the other Handlers have finished processing other Posts. This would also allow RMD to download multiple different forms of media from the same page, from sites like Tumblr. This is a larger change, as it requires an extra layer between Post finding and the URL Handlers.
