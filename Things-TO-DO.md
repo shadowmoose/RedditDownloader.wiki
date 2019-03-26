@@ -4,6 +4,7 @@
 + ~~Text-scraping implementation, of some variety.~~
 + Chase down remaining TODOs
 + Auto-building Docker container for RMD.
++ Ability to Delete and/or Interrupt Downloaded/Downloading files.
 
 ## Pre-3.0
 + ~~New Icon~~
