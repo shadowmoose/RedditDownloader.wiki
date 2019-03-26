@@ -3,8 +3,6 @@
 + Expand tests to include more files/all Handlers
 + ~~Text-scraping implementation, of some variety.~~
 + Chase down remaining TODOs
-+ GUI would be nice. *-In Progress*
-+ Probably worth the time to roll up a "db cleanup" method to call on exit.
 + Auto-building Docker container for RMD.
 
 ## Pre-3.0
@@ -25,6 +23,7 @@
 + ~~It may be time, in the interest of large batches, to move manifest information into a SQLite DB.~~
 + ~~(Probably) include a fix for broken Win10 Directories.~~
 + ~~The Manifest test should actually verify the SQL integrity.~~
++ ~~GUI would be nice.~~
 
 
 ## Low Priority:
@@ -36,4 +35,4 @@
 
 **Direct URL Download:** It'd be kinda cool to let the user directly pass in a raw URL, which would then be pushed through the Handlers. Maybe look at expanding threading support for albums to accompany this change.
 
-**Multi-File Concurrent Downloading:** If Posts link to pages with multiple files, these files should (ideally) be split up and added to a thread pool. This would allow larger Imgur albums/Tumblr posts/etc to download faster, in the event the other Handlers have finished processing other Posts. This would also allow RMD to download multiple different forms of media from the same page, from sites like Tumblr. This is a larger change, as it requires an extra layer between Post finding and the URL Handlers.
+~~**Multi-File Concurrent Downloading:** If Posts link to pages with multiple files, these files should (ideally) be split up and added to a thread pool. This would allow larger Imgur albums/Tumblr posts/etc to download faster, in the event the other Handlers have finished processing other Posts. This would also allow RMD to download multiple different forms of media from the same page, from sites like Tumblr. This is a larger change, as it requires an extra layer between Post finding and the URL Handlers.~~
