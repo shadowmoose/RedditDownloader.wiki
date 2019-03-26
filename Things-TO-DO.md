@@ -5,7 +5,7 @@
 + Chase down remaining TODOs
 + Auto-building Docker container for RMD.
 + Ability to Delete and/or Interrupt Downloaded/Downloading files.
-+ Fix the Imgur Handler's occasional bugged image downloads.
+
 
 ## Pre-3.0
 + ~~New Icon~~
