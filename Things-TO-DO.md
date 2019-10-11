@@ -1,6 +1,6 @@
 # List of things to do before I'll call it "Done"
 + ~~Full Wizard & Source/Filter Test~~
-+ Expand tests to include more files/all Handlers
++ ~~Expand tests to include more files/all Handlers~~
 + ~~Text-scraping implementation, of some variety.~~
 + Chase down remaining TODOs
 + Auto-building Docker container for RMD.
